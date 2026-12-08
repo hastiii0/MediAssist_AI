@@ -1,0 +1,18 @@
+[theme]
+# Primary healthcare blue for buttons, active tabs, and focus accents
+primaryColor = "#0284C7"
+
+# Clean medical white main canvas
+backgroundColor = "#F8FCFF"
+
+# Soft light cyan-blue for sidebar and input containers
+secondaryBackgroundColor = "#E6F6FD"
+
+# Deep slate-navy text for crisp readability
+textColor = "#0F172A"
+
+# Clean modern sans-serif typography
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"

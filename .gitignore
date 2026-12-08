@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Environment variables & secrets (NEVER commit API keys)
+.env
+.streamlit/secrets.toml
+
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
